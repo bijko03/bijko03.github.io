@@ -8,6 +8,7 @@
 - [뾰로롱 스튜디오 허브](https://bijko03.github.io/): 무료 도구·자료, 디지털 상품, 운영 안내, FAQ
 - [뾰로롱 스튜디오](https://bijko03.github.io/ppyororong-studio/): 스튜디오 소개, 무료 자료, 디지털 상품 14종, 맞춤 제작 안내
 - [E3 · Global Commerce](https://bijko03.github.io/e3/): 실무 자동화 템플릿·전자책·3D 모델링·글로벌 커머스 디자인 에셋 스튜디오 공식 페이지
+- [일잘러 실무 연구소 글 요약 인덱스](https://bijko03.github.io/blog/): 티스토리 블로그 「일잘러 실무 연구소」(iljalro-lab.tistory.com) 공개 글 49편의 핵심 2~3줄 요약·원문 링크·무료 도구 안내
 
 ## 무료 도구 (설치·회원가입 없음)
 - [연봉 실수령 계산기](https://bijko03.github.io/ppyororong-studio/tools/#salary)
